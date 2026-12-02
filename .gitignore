@@ -1,0 +1,15 @@
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.env
+
+# Data files
+*.csv
+*.xlsx
+*.xls
+
+# Temporary files
+*.log
+*.tmp
